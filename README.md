@@ -216,6 +216,7 @@ Related list: [awesome-ios](https://github.com/tborychowski/awesome-ios)
 - [OpenIn](https://loshadki.app/openin/) ★★★ 🔗 - Handle opening urls & files in different browsers (allows for rules or even javascripts) (Paid: $10)
 - [OpenInTerminal](https://github.com/Ji4n1ng/OpenInTerminal) ★★★ 🔗 - Finder toolbar and menubar app for MacOS to open the current directory in Terminal, iTerm, VSCode and others.
 - [OwlOCR](https://owlocr.com/) ★★★ 🔗 - OCR anything (Core version is free, Pro costs $8.99).
+- [Peeku Presence Coach](https://peeku.app/app-store) 🔗 - private Mac menu bar coach for walk reminders, eye-rest nudges, and local presence signals. Free on the Mac App Store.
 - [PDFgear](https://www.pdfgear.com/) ★★★ 🔗 - although with a decade old UI, it's a decent app for pdf annotation, and can make filling non-interactive forms a breeze. And it's free!
 - [Shiori](https://aki-null.net/shiori/) ★★★ 🔗 - pinboard client for mac (like Spotlight for pinboard).
 
